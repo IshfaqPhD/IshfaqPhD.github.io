@@ -16,6 +16,65 @@
   <script defer src="assets/main.js"></script>
 
   <style>
+
+    /* NEWS & UPDATES */
+
+    .news-section {
+      background: #f5f8fb;
+    }
+
+    .news-list {
+      margin-top: 32px;
+    }
+
+    .news-item {
+      display: grid;
+      grid-template-columns: 130px minmax(0, 1fr);
+      gap: 24px;
+      padding: 24px 0;
+      border-bottom: 1px solid #dce5ed;
+    }
+
+    .news-item time {
+      color: #168f87;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      padding-top: 5px;
+    }
+
+    .news-category {
+      display: inline-block;
+      color: #168f87;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .news-item h3 {
+      color: #14273d;
+      font-size: 20px;
+      margin: 0 0 8px;
+    }
+
+    .news-item p {
+      color: #617187;
+      font-size: 15px;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .news-archive {
+      margin-top: 24px;
+    }
+
+    .news-archive summary {
+      color: #168f87;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 12px 0;
+    }
+
     /* GALLERY CATEGORY CARDS */
 
     .gallery-categories {
@@ -130,14 +189,14 @@
 
     /* PHOTO GRID */
 
-    .-gallery {
+    .research-gallery {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 20px;
       margin-top: 24px;
     }
 
-    .-gallery figure {
+    .research-gallery figure {
       margin: 0;
       overflow: hidden;
       border-radius: 16px;
@@ -145,12 +204,12 @@
       border: 1px solid rgba(255,255,255,.12);
     }
 
-    .-gallery a {
+    .research-gallery a {
       display: block;
       overflow: hidden;
     }
 
-    .-gallery img {
+    .research-gallery img {
       display: block;
       width: 100%;
       height: 260px;
@@ -158,11 +217,11 @@
       transition: transform .4s ease;
     }
 
-    .-gallery figure:hover img {
+    .research-gallery figure:hover img {
       transform: scale(1.06);
     }
 
-    .-gallery figcaption {
+    .research-gallery figcaption {
       padding: 14px 16px;
       color: #d9e5ee;
       font-size: 14px;
@@ -210,15 +269,16 @@
     /* RESPONSIVE DESIGN */
 
     @media (max-width: 900px) {
-      .-gallery {
+      .research-gallery {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
     }
 
     @media (max-width: 700px) {
+
       .gallery-categories,
       .gallery-video-grid,
-      .-gallery {
+      .research-gallery {
         grid-template-columns: 1fr;
       }
 
@@ -226,24 +286,35 @@
       .gallery-video-cover {
         height: 220px;
       }
+
+      .news-item {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        padding: 20px 0;
+      }
     }
+
   </style>
 </head>
 
 <body>
+
   <a class="skip" href="#main">Skip to content</a>
 
   <!-- HEADER -->
+
   <header class="site-header" id="top">
     <div class="shell nav-wrap">
 
       <a class="brand" href="#top"
          aria-label="Ishfaq Bashir Sofi, homepage">
+
         <img
           src="assets/sofi-logo.png"
-          alt=" portfolio logo"
+          alt="Research portfolio logo"
           class="site-logo"
         >
+
         <span class="brand-name">
           ISHFAQ BASHIR SOFI, PhD
           <small>RESEARCH PORTFOLIO</small>
@@ -255,11 +326,16 @@
               aria-expanded="false"
               aria-controls="site-nav"
               aria-label="Toggle navigation">
+
         <span></span><span></span><span></span>
+
       </button>
 
-      <nav id="site-nav" class="nav" aria-label="Main navigation">
+      <nav id="site-nav" class="nav"
+           aria-label="Main navigation">
+
         <a href="#about">About</a>
+        <a href="#news">News</a>
         <a href="#research">Research</a>
         <a href="#education">Education</a>
         <a href="#projects">Projects</a>
@@ -268,18 +344,23 @@
         <a href="#experience">Experience</a>
         <a href="#recognition">Recognition</a>
         <a href="#contact">Contact</a>
+
       </nav>
+
     </div>
   </header>
 
   <main id="main">
 
     <!-- HERO -->
+
     <section class="hero" aria-labelledby="hero-heading">
+
       <div class="hero-grid" aria-hidden="true"></div>
       <div class="hero-orb" aria-hidden="true"></div>
 
       <div class="shell hero-layout">
+
         <div class="hero-copy reveal">
 
           <div class="eyebrow">
@@ -293,60 +374,87 @@
           </h1>
 
           <p class="hero-lead">
+
             <strong>Ishfaq Bashir Sofi, PhD</strong> —
             A researcher developing robust, scalable,
             and efficient AI-driven approaches to
             cybersecurity, with a focus on generative
             learning and network intrusion detection.
+
           </p>
 
           <div class="hero-actions">
+
             <a class="button primary" href="#research">
               Explore my research
               <span aria-hidden="true">↗</span>
             </a>
+
             <a class="button secondary" href="#publications">
               View publications
               <span aria-hidden="true">→</span>
             </a>
+
           </div>
 
           <div class="hero-foot">
+
             <span class="pulse"></span>
+
             Open to research collaboration
+
             <span class="foot-separator">/</span>
+
             Montréal, Canada
+
           </div>
         </div>
 
         <div class="hero-art reveal">
+
           <div class="hero-profile">
+
             <img
               src="assets/pic.jpg"
               alt="Dr. Ishfaq Bashir Sofi"
               class="hero-profile-photo"
             >
+
           </div>
         </div>
+
       </div>
     </section>
 
     <!-- ABOUT -->
+
     <section class="section about" id="about">
+
       <div class="shell two-col">
+
         <div class="section-side reveal">
+
           <span class="section-index">01 — ABOUT</span>
-          <h2>Research with<br><em>Real-World</em> Impact.</h2>
+
+          <h2>
+            Research with<br>
+            <em>Real-World</em> Impact.
+          </h2>
+
         </div>
 
         <div class="section-main reveal">
+
           <p class="intro">
+
             My work sits at the intersection of artificial
             intelligence, network security, and efficient
             machine learning.
+
           </p>
 
           <p>
+
             I earned my PhD in Electrical and Computer
             Engineering at <strong>Concordia University,
             Montréal</strong>. My doctoral research explored
@@ -354,251 +462,602 @@
             scalable intrusion detection systems, addressing
             challenges such as rare cyberattacks, imbalanced
             datasets, and computational constraints.
+
           </p>
 
           <p>
+
             I am particularly interested in translating
             rigorous AI research into security solutions
             that are reliable, reproducible, and practical
             to deploy.
+
           </p>
 
           <div class="inline-meta">
+
             <div>
+
               <small>EDUCATION</small>
-              <strong>PhD · Electrical & Computer Engineering</strong>
+
+              <strong>
+                PhD · Electrical & Computer Engineering
+              </strong>
+
               <span>Concordia University, Canada</span>
+
             </div>
+
             <div>
+
               <small>FOCUS</small>
+
               <strong>AI-Driven Cybersecurity</strong>
-              <span>Generative AI · Intrusion Detection · Efficient ML</span>
+
+              <span>
+                Generative AI · Intrusion Detection · Efficient ML
+              </span>
+
             </div>
+
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWS & UPDATES -->
+
+    <section class="section news-section" id="news">
+
+      <div class="shell">
+
+        <div class="section-heading">
+
+          <div>
+
+            <span class="section-index">
+              NEWS & UPDATES
+            </span>
+
+            <h2>Latest <em>News.</em></h2>
+
+          </div>
+
+          <p>
+            Recent research achievements, publications,
+            and academic milestones.
+          </p>
+
+        </div>
+
+        <div class="news-list">
+
+          <!-- NEWS 1 -->
+
+          <article class="news-item">
+
+            <time datetime="2026-12">DEC 2026</time>
+
+            <div>
+
+              <span class="news-category">
+                Journal Acceptance
+              </span>
+
+              <h3>IEEE Transactions Publication</h3>
+
+              <p>
+
+                Our research on transformer-based knowledge
+                distillation and GAN augmentation for lightweight
+                intrusion detection has been accepted in IEEE
+                Transactions on Machine Learning in
+                Communications and Networking (TMLCN).
+
+              </p>
+
+            </div>
+          </article>
+
+          <!-- NEWS 2 -->
+
+          <article class="news-item">
+
+            <time datetime="2026-09">SEP 2026</time>
+
+            <div>
+
+              <span class="news-category">
+                Academic Milestone
+              </span>
+
+              <h3>PhD Completed</h3>
+
+              <p>
+
+                Completed my PhD in Electrical and Computer
+                Engineering at Concordia University,
+                Montréal, Canada.
+
+              </p>
+
+            </div>
+          </article>
+
+          <!-- NEWS 3 -->
+
+          <article class="news-item">
+
+            <time datetime="2026">2026</time>
+
+            <div>
+
+              <span class="news-category">
+                Conference Publication
+              </span>
+
+              <h3>IEEE ICCCN 2026</h3>
+
+              <p>
+
+                Our research on Multi-View GAN-Based Intrusion
+                Detection with Temporal Reconstruction and
+                Class-Aware Feature Balancing has been accepted
+                at IEEE ICCCN 2026.
+
+              </p>
+
+            </div>
+          </article>
+
+          <!-- NEWS 4 -->
+
+          <article class="news-item">
+
+            <time datetime="2026">2026</time>
+
+            <div>
+
+              <span class="news-category">
+                Conference Publication
+              </span>
+
+              <h3>IEEE ICC 2026</h3>
+
+              <p>
+
+                Our research paper, LIME: Lightweight
+                Multi-head Early-exit Transformer for
+                Network Intrusion Detection, has been
+                accepted at IEEE ICC 2026.
+
+              </p>
+
+            </div>
+          </article>
+
+          <!-- OLDER NEWS -->
+
+          <details class="news-archive">
+
+            <summary>View older news</summary>
+
+            <article class="news-item">
+
+              <time datetime="2025">2025</time>
+
+              <div>
+
+                <span class="news-category">
+                  Research Award
+                </span>
+
+                <h3>IEEE GLOBECOM Travel Grant</h3>
+
+                <p>
+
+                  Received the IEEE Communications Society
+                  GLOBECOM Travel Grant 2025.
+
+                </p>
+
+              </div>
+            </article>
+
+            <article class="news-item">
+
+              <time datetime="2025">2025</time>
+
+              <div>
+
+                <span class="news-category">
+                  Conference Publication
+                </span>
+
+                <h3>IEEE GLOBECOM 2025</h3>
+
+                <p>
+
+                  Our research paper, AE-Multi-WGAN:
+                  A Robust Multi-Attack Detection IDS for
+                  Imbalanced Datasets, has been accepted
+                  at IEEE GLOBECOM 2025.
+
+                </p>
+
+              </div>
+            </article>
+
+          </details>
+
         </div>
       </div>
     </section>
 
     <!-- RESEARCH -->
+
     <section class="section research-section" id="research">
+
       <div class="shell">
+
         <div class="section-heading reveal">
+
           <div>
+
             <span class="section-index">02 — RESEARCH</span>
+
             <h2>Research <em>Directions.</em></h2>
+
           </div>
+
           <p>
+
             Advancing intelligent defense through generative
             modeling, robust learning, and efficient architectures.
+
           </p>
+
         </div>
 
         <div class="research-grid">
+
           <article class="research-card reveal">
+
             <span class="card-number">01 /</span>
+
             <div class="card-icon">◎</div>
+
             <h3>Generative AI for Cybersecurity</h3>
+
             <p>
+
               Generative adversarial networks and synthetic
               data approaches for improving the detection
               of rare and underrepresented cyberattacks.
+
             </p>
+
             <div class="tag-row">
+
               <span>GANs</span>
               <span>Data Augmentation</span>
               <span>Rare Attacks</span>
+
             </div>
           </article>
 
           <article class="research-card reveal">
+
             <span class="card-number">02 /</span>
+
             <div class="card-icon">⌘</div>
+
             <h3>Intelligent Intrusion Detection</h3>
+
             <p>
+
               Robust machine learning systems for identifying
               malicious network behavior under class imbalance
               and changing threat conditions.
+
             </p>
+
             <div class="tag-row">
+
               <span>Network Security</span>
               <span>IDS</span>
               <span>Imbalance</span>
+
             </div>
           </article>
 
           <article class="research-card reveal">
+
             <span class="card-number">03 /</span>
+
             <div class="card-icon">◇</div>
+
             <h3>Efficient & Deployable AI</h3>
+
             <p>
+
               Lightweight neural architectures, knowledge
               distillation, and efficient inference for
               resource-constrained security environments.
+
             </p>
+
             <div class="tag-row">
+
               <span>Transformers</span>
               <span>Edge AI</span>
               <span>Efficiency</span>
+
             </div>
           </article>
+
         </div>
       </div>
     </section>
 
     <!-- EDUCATION -->
+
     <section class="section" id="education">
+
       <div class="shell">
+
         <div class="section-heading">
+
           <div>
+
             <span class="section-index">EDUCATION</span>
+
             <h2>Academic <em>Qualifications.</em></h2>
+
           </div>
         </div>
 
         <div class="detail-grid">
+
           <article class="detail-card">
+
             <span>2022—2026 · CANADA</span>
+
             <h3>PhD, Electrical & Computer Engineering</h3>
+
             <p>Concordia University, Montréal</p>
+
             <p>
+
               Generative AI, cybersecurity, class-imbalanced
               learning, rare-attack detection, and efficient
               intrusion detection.
+
             </p>
+
           </article>
 
           <article class="detail-card">
+
             <span>2016—2018 · INDIA</span>
+
             <h3>M.Tech, Electronics & Communication Engineering</h3>
+
             <p>Lovely Professional University, Punjab</p>
+
             <p>
+
               Research in energy-efficient Massive MIMO
               and 5G networks.
+
             </p>
+
           </article>
 
           <article class="detail-card">
+
             <span>2013—2015 · INDIA</span>
+
             <h3>MSc, Electronics & IT</h3>
+
             <p>University of Kashmir, Srinagar</p>
+
             <p>
+
               Electronics, instrumentation, and
               information technologies.
+
             </p>
+
           </article>
+
         </div>
       </div>
     </section>
 
     <!-- PROJECTS -->
+
     <section class="section research-section" id="projects">
+
       <div class="shell">
+
         <div class="section-heading">
+
           <div>
-            <span class="section-index">RESEARCH PROJECTS</span>
+
+            <span class="section-index">
+              RESEARCH PROJECTS
+            </span>
+
             <h2>Projects & <em>Research Themes.</em></h2>
+
           </div>
         </div>
 
         <div class="detail-grid">
+
           <article class="detail-card">
+
             <span>CYBERSECURITY · GENERATIVE AI</span>
+
             <h3>
+
               Generative Adversarial Networks for Robust
               and Scalable Intrusion Detection Systems
+
             </h3>
+
             <p>
+
               Class-aware GAN augmentation, WGAN-GP,
               autoencoders, rare-attack recognition,
               imbalanced network traffic, and lightweight IDS.
+
             </p>
+
           </article>
 
           <article class="detail-card">
+
             <span>WIRELESS · 5G</span>
+
             <h3>
+
               Energy Efficiency Optimization of
               Massive MIMO Networks
+
             </h3>
+
             <p>
+
               Energy-efficient 5G networks, capacity,
               throughput, latency, and quality-of-service
               trade-offs in large antenna systems.
+
             </p>
+
           </article>
 
           <article class="detail-card">
+
             <span>RESEARCH INTERESTS</span>
+
             <h3>Intelligent and Trustworthy Network Security</h3>
+
             <p>
+
               Explainable AI, IoT security, knowledge
               distillation, edge AI, and secure communications.
+
             </p>
+
           </article>
+
         </div>
       </div>
     </section>
 
     <!-- RESEARCH EXPERIENCE -->
+
     <section class="section" id="research-experience">
+
       <div class="shell">
+
         <div class="section-heading">
+
           <div>
+
             <span class="section-index">APPOINTMENTS</span>
+
             <h2>Research <em>Experience.</em></h2>
+
           </div>
         </div>
 
         <div class="detail-grid">
+
           <article class="detail-card">
+
             <span>2026—PRESENT</span>
+
             <h3>Associate Researcher</h3>
+
             <p>Concordia University, Canada</p>
+
             <p>
+
               Research on generative AI and adaptive,
               efficient, trustworthy intrusion detection
-              systems. Position wording is reproduced
-              from the Strikingly profile.
+              systems.
+
             </p>
+
           </article>
 
           <article class="detail-card">
+
             <span>2022—2026</span>
+
             <h3>Research Assistant</h3>
+
             <p>Concordia University, Canada</p>
+
             <p>
+
               Doctoral research on class imbalance,
               minority attacks, data scarcity, and
               lightweight AI-based cybersecurity.
+
             </p>
+
           </article>
 
           <article class="detail-card">
+
             <span>2020—2021</span>
+
             <h3>Junior Research Fellow</h3>
+
             <p>University of Kashmir, India</p>
+
             <p>
+
               DST-funded work on energy-efficient
               millimeter-wave antennas for 5G and
               IoT applications.
+
             </p>
+
           </article>
+
         </div>
       </div>
     </section>
 
     <!-- PUBLICATIONS -->
+
     <section class="section publications" id="publications">
+
       <div class="shell">
+
         <div class="section-heading reveal">
+
           <div>
-            <span class="section-index">03 — SELECTED WORK</span>
+
+            <span class="section-index">
+              03 — SELECTED WORK
+            </span>
+
             <h2>Research <em>Publications.</em></h2>
+
           </div>
+
           <p></p>
+
         </div>
 
         <div class="publication-tools">
+
           <input
             id="publication-search"
             type="search"
@@ -608,44 +1067,64 @@
 
           <select id="publication-filter"
                   aria-label="Filter publications">
+
             <option value="all">All publications</option>
+
             <option value="journal">Journals & chapters</option>
+
             <option value="conference">Conferences</option>
+
             <option value="thesis">Theses</option>
+
           </select>
 
-          <span id="publication-count" aria-live="polite"></span>
+          <span id="publication-count"
+                aria-live="polite"></span>
+
         </div>
 
-        <div class="publication-list" id="publication-list"></div>
+        <div class="publication-list"
+             id="publication-list"></div>
 
-        <p class="publication-note">
-          
-        </p>
+        <p class="publication-note"></p>
+
       </div>
     </section>
 
-    <!-- NEW RESEARCH GALLERY -->
+    <!-- RESEARCH GALLERY -->
+
     <section class="section" id="gallery">
+
       <div class="shell">
 
         <div class="section-heading">
+
           <div>
+
             <span class="section-index">
               RESEARCH & ACADEMIC LIFE
             </span>
+
             <h2>Research <em>Gallery.</em></h2>
+
           </div>
+
           <p>
+
             Explore moments from conferences, research
             presentations, and academic activities.
+
           </p>
+
         </div>
 
         <!-- CATEGORY SELECTION -->
-        <div class="gallery-categories" id="gallery-categories">
+
+        <div class="gallery-categories"
+             id="gallery-categories">
 
           <!-- PHOTOS CARD -->
+
           <button class="gallery-category"
                   type="button"
                   onclick="showGallery('photos')">
@@ -656,38 +1135,54 @@
             >
 
             <div class="gallery-category-info">
+
               <h3>Photos</h3>
+
               <p>
+
                 Conferences, research activities,
                 and academic moments.
+
               </p>
+
               <span>Explore Photos →</span>
+
             </div>
           </button>
 
           <!-- VIDEOS CARD -->
+
           <button class="gallery-category"
                   type="button"
                   onclick="showGallery('videos')">
 
             <div class="gallery-video-cover">
+
               <span class="gallery-play-icon"
                     aria-hidden="true">▶</span>
+
             </div>
 
             <div class="gallery-category-info">
+
               <h3>Videos</h3>
+
               <p>
+
                 Research talks, academic presentations,
-                and conference activities.
+                and professional activities.
+
               </p>
-              <span>Watch Videos →</span>
+
+              <span>Explore Videos →</span>
+
             </div>
           </button>
 
         </div>
 
         <!-- PHOTO COLLECTION -->
+
         <div id="gallery-photos"
              class="gallery-collection"
              hidden>
@@ -695,7 +1190,9 @@
           <button class="gallery-back"
                   type="button"
                   onclick="showGallery('home')">
+
             ← Back to Gallery
+
           </button>
 
           <h3 class="gallery-subtitle">
@@ -705,124 +1202,190 @@
           <div class="research-gallery">
 
             <figure>
+
               <a href="assets/gallery/photos/1.webp"
                  target="_blank"
                  rel="noopener noreferrer">
+
                 <img
                   src="assets/gallery/photos/1.webp"
                   alt="Academic moment in the city"
                   loading="lazy"
                 >
+
               </a>
-              <figcaption>Academic Moment · 01</figcaption>
+
+              <figcaption>
+                Academic Moment · 01
+              </figcaption>
+
             </figure>
 
             <figure>
+
               <a href="assets/gallery/photos/2.webp"
                  target="_blank"
                  rel="noopener noreferrer">
+
                 <img
                   src="assets/gallery/photos/2.webp"
                   alt="Research poster presentation"
                   loading="lazy"
                 >
+
               </a>
-              <figcaption>Research Presentation · 02</figcaption>
+
+              <figcaption>
+                Research Presentation · 02
+              </figcaption>
+
             </figure>
 
             <figure>
+
               <a href="assets/gallery/photos/3.webp"
                  target="_blank"
                  rel="noopener noreferrer">
+
                 <img
                   src="assets/gallery/photos/3.webp"
                   alt="Academic research discussion"
                   loading="lazy"
                 >
+
               </a>
-              <figcaption>Research Discussion · 03</figcaption>
+
+              <figcaption>
+                Research Discussion · 03
+              </figcaption>
+
             </figure>
 
             <figure>
+
               <a href="assets/gallery/photos/4.webp"
                  target="_blank"
                  rel="noopener noreferrer">
+
                 <img
                   src="assets/gallery/photos/4.webp"
                   alt="Conference poster presentation"
                   loading="lazy"
                 >
+
               </a>
-              <figcaption>Conference Presentation · 04</figcaption>
+
+              <figcaption>
+                Conference Presentation · 04
+              </figcaption>
+
             </figure>
 
             <figure>
+
               <a href="assets/gallery/photos/5.webp"
                  target="_blank"
                  rel="noopener noreferrer">
+
                 <img
                   src="assets/gallery/photos/5.webp"
                   alt="Academic seminar presentation"
                   loading="lazy"
                 >
+
               </a>
-              <figcaption>Academic Presentation · 05</figcaption>
+
+              <figcaption>
+                Academic Presentation · 05
+              </figcaption>
+
             </figure>
+
             <figure>
+
               <a href="assets/gallery/photos/pic.jpg"
                  target="_blank"
                  rel="noopener noreferrer">
+
                 <img
                   src="assets/gallery/photos/pic.jpg"
                   alt="Academic research discussion"
                   loading="lazy"
                 >
+
               </a>
-              <figcaption>Research Discussion · 06</figcaption>
+
+              <figcaption>
+                Research Discussion · 06
+              </figcaption>
+
             </figure>
-                        <figure>
+
+            <figure>
+
               <a href="assets/gallery/photos/07.jpg"
                  target="_blank"
                  rel="noopener noreferrer">
+
                 <img
                   src="assets/gallery/photos/07.jpg"
                   alt="Conference poster presentation"
                   loading="lazy"
                 >
+
               </a>
-              <figcaption>Conference Presentation · 07</figcaption>
+
+              <figcaption>
+                Conference Presentation · 07
+              </figcaption>
+
             </figure>
 
             <figure>
+
               <a href="assets/gallery/photos/08.jpg"
                  target="_blank"
                  rel="noopener noreferrer">
+
                 <img
                   src="assets/gallery/photos/08.jpg"
                   alt="Academic seminar presentation"
                   loading="lazy"
                 >
+
               </a>
-              <figcaption>Academic Presentation · 08</figcaption>
+
+              <figcaption>
+                Academic Presentation · 08
+              </figcaption>
+
             </figure>
+
             <figure>
+
               <a href="assets/gallery/photos/09.jpg"
                  target="_blank"
                  rel="noopener noreferrer">
+
                 <img
                   src="assets/gallery/photos/09.jpg"
                   alt="Academic research discussion"
                   loading="lazy"
                 >
-              </a>
-              <figcaption>Research Discussion · 09</figcaption>
-            </figure>
 
+              </a>
+
+              <figcaption>
+                Research Discussion · 09
+              </figcaption>
+
+            </figure>
 
           </div>
         </div>
 
         <!-- VIDEO COLLECTION -->
+
         <div id="gallery-videos"
              class="gallery-collection"
              hidden>
@@ -830,22 +1393,33 @@
           <button class="gallery-back"
                   type="button"
                   onclick="showGallery('home')">
+
             ← Back to Gallery
+
           </button>
 
-          <h3 class="gallery-subtitle">Research Videos</h3>
+          <h3 class="gallery-subtitle">
+            Research Videos
+          </h3>
 
           <div class="gallery-video-grid">
 
-            <!-- VIDEO 1 -->
             <figure>
+
               <video controls preload="metadata">
+
                 <source
                   src="assets/gallery/videos/presentation1.mp4"
                   type="video/mp4">
+
                 Your browser does not support video playback.
+
               </video>
-              <figcaption>Research Presentation</figcaption>
+
+              <figcaption>
+                Research Presentation
+              </figcaption>
+
             </figure>
 
           </div>
@@ -855,196 +1429,299 @@
     </section>
 
     <!-- EXPERIENCE -->
-    <section class="section experience-section" id="experience">
+
+    <section class="section experience-section"
+             id="experience">
+
       <div class="shell two-col">
 
         <div class="section-side reveal">
-          <span class="section-index">04 — ACADEMIC PATH</span>
+
+          <span class="section-index">
+            04 — ACADEMIC PATH
+          </span>
+
           <h2>
+
             Experience &<br>
             <em>Education.</em>
+
           </h2>
+
         </div>
 
         <div class="timeline reveal">
+
           <div class="timeline-item">
+
             <span class="timeline-date">2026</span>
+
             <div>
+
               <h3>PhD, Electrical & Computer Engineering</h3>
+
               <p>Concordia University · Montréal, Canada</p>
+
               <small>
+
                 Doctoral research: Generative Adversarial
                 Networks for Robust and Scalable Intrusion
                 Detection Systems
+
               </small>
+
             </div>
           </div>
 
           <div class="timeline-item">
+
             <span class="timeline-date">RESEARCH</span>
+
             <div>
+
               <h3>AI & Cybersecurity Research</h3>
+
               <p>
+
                 Generative models · intrusion detection ·
                 efficient deep learning
+
               </p>
+
               <small>
+
                 Research spanning rare-attack detection,
                 class imbalance mitigation, and scalable
                 intelligent security architectures.
+
               </small>
+
             </div>
           </div>
 
           <div class="timeline-item">
+
             <span class="timeline-date">TEACHING</span>
+
             <div>
+
               <h3>Teaching & Student Supervision</h3>
-              <p><strong>Concordia University</strong></p>
+
+              <p>
+                <strong>Concordia University</strong>
+              </p>
+
               <small>
+
                 Teaching Assistant, Concordia University,
                 Montréal, Canada | 2022–2026
+
                 <br>
+
                 Course: COEN 311, Computer Organization and Software
+
               </small>
 
-              <p><strong>University of Kashmir</strong></p>
+              <p>
+                <strong>University of Kashmir</strong>
+              </p>
+
               <small>
+
                 Academic teaching experience and M.Tech
                 student supervision.
+
               </small>
-             
+
             </div>
           </div>
+
         </div>
       </div>
     </section>
 
     <!-- RECOGNITION -->
-    <section class="section recognition-section" id="recognition">
+
+    <section class="section recognition-section"
+             id="recognition">
+
       <div class="shell">
 
         <div class="section-heading reveal">
+
           <div>
-            <span class="section-index">05 — RECOGNITION</span>
+
+            <span class="section-index">
+              05 — RECOGNITION
+            </span>
+
             <h2>Honors & <em>Awards.</em></h2>
+
           </div>
         </div>
 
         <div class="award-grid reveal">
+
           <div>
+
             <span>01</span>
+
             <h3>IEEE GLOBECOM Travel Grant</h3>
+
             <p>IEEE Communications Society · 2025</p>
+
           </div>
 
           <div>
+
             <span>02</span>
+
             <h3>Concordia Graduate Doctoral Fellowship</h3>
+
             <p>Concordia University</p>
+
           </div>
 
           <div>
+
             <span>03</span>
+
             <h3>International Tuition Award for Excellence</h3>
+
             <p>Concordia University</p>
+
           </div>
 
           <div>
+
             <span>04</span>
+
             <h3>Junior Research Fellowship</h3>
+
             <p>
+
               Department of Science & Technology,
               Government of India
+
             </p>
+
           </div>
 
           <div>
+
             <span>05</span>
+
             <h3>Concordia University Research Assistantship</h3>
+
             <p>Concordia University</p>
+
           </div>
+
         </div>
       </div>
     </section>
 
     <!-- CONTACT -->
+
     <section class="contact-section" id="contact">
+
       <div class="shell contact-layout">
 
         <div class="reveal">
-          <span class="section-index">06 — CONNECT</span>
+
+          <span class="section-index">
+            06 — CONNECT
+          </span>
 
           <h2>
+
             Let's build<br>
             <em>what's next.</em>
+
           </h2>
 
           <p>
+
             Interested in research collaboration, academic
             opportunities, or discussing AI and cybersecurity?
             I'd be glad to connect.
+
           </p>
 
           <a class="button primary contact-button"
              id="email-link"
              href="#contact">
+
             Get in touch
+
             <span aria-hidden="true">↗</span>
+
           </a>
 
-          <div class="contact-links" id="contact-links"></div>
-        </div>
+          <div class="contact-links"
+               id="contact-links"></div>
 
-        <div class="contact-graphic" aria-hidden="true">
-          IS<span>.</span>
         </div>
-
       </div>
     </section>
 
   </main>
 
   <!-- FOOTER -->
-  <footer class="footer">
-    <div class="shell footer-inner">
-      <span>
-        © <span id="year"></span> Ishfaq Bashir Sofi.
-        All rights reserved.
-      </span>
-      <span>
-        DESIGNED FOR RESEARCH & DISCOVERY
-        <a href="#top">BACK TO TOP ↑</a>
-      </span>
+
+  <footer class="site-footer">
+
+    <div class="shell">
+
+      <p>© 2026 Ishfaq Bashir Sofi.</p>
+
+      <a href="#top">Back to top ↑</a>
+
     </div>
+
   </footer>
 
-  <!-- GALLERY SWITCHING SCRIPT -->
+  <!-- GALLERY NAVIGATION FALLBACK -->
+
   <script>
-    function showGallery(category) {
-      const home = document.getElementById('gallery-categories');
-      const photos = document.getElementById('gallery-photos');
-      const videos = document.getElementById('gallery-videos');
 
-      home.hidden = category !== 'home';
-      photos.hidden = category !== 'photos';
-      videos.hidden = category !== 'videos';
+    window.addEventListener('DOMContentLoaded', function () {
 
-      if (category !== 'videos') {
-        videos.querySelectorAll('video').forEach(function(video) {
-          video.pause();
-        });
+      if (typeof window.showGallery !== 'function') {
+
+        window.showGallery = function (view) {
+
+          document.getElementById(
+            'gallery-categories'
+          ).hidden = view !== 'home';
+
+          document.getElementById(
+            'gallery-photos'
+          ).hidden = view !== 'photos';
+
+          document.getElementById(
+            'gallery-videos'
+          ).hidden = view !== 'videos';
+
+          if (view !== 'videos') {
+
+            document.querySelectorAll(
+              '#gallery-videos video'
+            ).forEach(function (video) {
+
+              video.pause();
+
+            });
+
+          }
+
+        };
+
       }
 
-      document.getElementById('gallery').scrollIntoView({
-        behavior: 'smooth',
-        block: 'start'
-      });
-    }
+    });
+
   </script>
 
 </body>
 </html>
-
-
-
