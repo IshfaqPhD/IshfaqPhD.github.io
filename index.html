@@ -228,6 +228,78 @@
         height: 220px;
       }
     }
+  
+    /* NEWS & UPDATES SECTION */
+
+    .news-section {
+      background: #f5f8fb;
+    }
+
+    .news-list {
+      margin-top: 32px;
+    }
+
+    .news-item {
+      display: grid;
+      grid-template-columns: 130px minmax(0, 1fr);
+      gap: 24px;
+      padding: 24px 0;
+      border-bottom: 1px solid #dce5ed;
+    }
+
+    .news-item time {
+      color: #168f87;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      padding-top: 5px;
+    }
+
+    .news-category {
+      display: inline-block;
+      color: #168f87;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .news-item h3 {
+      color: #14273d;
+      font-size: 20px;
+      margin: 0 0 8px;
+    }
+
+    .news-item p {
+      color: #617187;
+      font-size: 15px;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .news-archive {
+      margin-top: 24px;
+    }
+
+    .news-archive summary {
+      color: #168f87;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 12px 0;
+    }
+
+    .news-archive summary:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 700px) {
+      .news-item {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        padding: 20px 0;
+      }
+    }
+
+
   </style>
 </head>
 
@@ -261,6 +333,7 @@
 
       <nav id="site-nav" class="nav" aria-label="Main navigation">
         <a href="#about">About</a>
+        <a href="#news">News</a>
         <a href="#research">Research</a>
         <a href="#education">Education</a>
         <a href="#projects">Projects</a>
@@ -379,6 +452,84 @@
         </div>
       </div>
     </section>
+    
+    <!-- NEWS & UPDATES -->
+    <section class="section news-section" id="news">
+      <div class="shell">
+
+        <div class="section-heading">
+          <div>
+            <span class="section-index">NEWS & UPDATES</span>
+            <h2>Latest <em>News.</em></h2>
+          </div>
+          <p>Recent research achievements, publications, and academic milestones.</p>
+        </div>
+
+        <div class="news-list">
+
+          <article class="news-item">
+            <time datetime="2026-12">DEC 2026</time>
+            <div>
+              <span class="news-category">Journal Acceptance</span>
+              <h3>IEEE Transactions on Machine Learning in Communications and Networking</h3>
+              <p>Our research on transformer-based knowledge distillation with CPCA and GAN augmentation for lightweight intrusion detection has been accepted in IEEE TMLCN.</p>
+            </div>
+          </article>
+
+          <article class="news-item">
+            <time datetime="2026-09">SEP 2026</time>
+            <div>
+              <span class="news-category">Academic Milestone</span>
+              <h3>PhD Completed</h3>
+              <p>Completed my PhD in Electrical and Computer Engineering at Concordia University, Montréal, Canada.</p>
+            </div>
+          </article>
+
+          <article class="news-item">
+            <time datetime="2026">2026</time>
+            <div>
+              <span class="news-category">Conference Publication</span>
+              <h3>IEEE ICCCN 2026</h3>
+              <p>Our research on Multi-View GAN-Based Intrusion Detection with Temporal Reconstruction and Class-Aware Feature Balancing was accepted at IEEE ICCCN 2026.</p>
+            </div>
+          </article>
+
+          <article class="news-item">
+            <time datetime="2026">2026</time>
+            <div>
+              <span class="news-category">Conference Publication</span>
+              <h3>IEEE ICC 2026</h3>
+              <p>Our research paper, LIME: Lightweight Multi-head Early-exit Transformer for Network Intrusion Detection, was accepted at IEEE ICC 2026.</p>
+            </div>
+          </article>
+
+          <details class="news-archive">
+            <summary>View older news</summary>
+
+            <article class="news-item">
+              <time datetime="2025">2025</time>
+              <div>
+                <span class="news-category">Award</span>
+                <h3>IEEE GLOBECOM Travel Grant</h3>
+                <p>Received the IEEE Communications Society GLOBECOM Travel Grant 2025.</p>
+              </div>
+            </article>
+
+            <article class="news-item">
+              <time datetime="2025">2025</time>
+              <div>
+                <span class="news-category">Conference Publication</span>
+                <h3>IEEE GLOBECOM 2025</h3>
+                <p>Our research paper, AE-Multi-WGAN: A Robust Multi-Attack Detection IDS for Imbalanced Datasets, was accepted at IEEE GLOBECOM 2025.</p>
+              </div>
+            </article>
+
+          </details>
+
+        </div>
+      </div>
+    </section>
+
 
     <!-- RESEARCH -->
     <section class="section research-section" id="research">
